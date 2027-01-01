@@ -3,7 +3,7 @@
 fetch("https://api.github.com/repos/rognorim/Campfire-releases/releases/latest")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(release => {
-    const file = release.assets.find(a => /^Campfire-Setup.*\.exe$/.test(a.name));
+    const file = release.assets.find(a => a.name === "Campfire-Setup.exe");
     if (file) for (const a of document.querySelectorAll("a[data-dl]")) a.href = file.browser_download_url;
   })
   .catch(() => {});

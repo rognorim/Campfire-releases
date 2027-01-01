@@ -1,0 +1,24 @@
+@font-face { font-family: Onest; src: url(Onest.ttf); font-weight: 100 900; font-display: swap; }
+:root { --bg: #17161c; --panel: #222128; --line: #33313d; --text: #f1eff7; --dim: #b3afc2; --accent: #7c3aed; --ember: #ff9d2e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font: 16px/1.6 Onest, system-ui, sans-serif; background: var(--bg); color: var(--text); }
+header { text-align: center; padding: 64px 20px 40px; background: radial-gradient(ellipse 60% 90% at 50% 100%, rgb(249 115 22 / .22), transparent 70%), linear-gradient(180deg, #0d0b1e, #1b1240 70%, var(--bg)); }
+h1 { font-size: clamp(40px, 8vw, 64px); line-height: 1.15; font-weight: 800; }
+header p { max-width: 520px; margin: 12px auto 0; color: var(--dim); }
+.btn { display: inline-block; margin-top: 12px; padding: 13px 28px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.btn:hover { filter: brightness(1.12); }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 900px; margin: 0 auto; padding: 20px 16px; }
+nav a { padding: 5px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--dim); text-decoration: none; font-size: 14px; }
+nav a:hover { color: var(--text); border-color: var(--accent); }
+main { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 32px; align-items: center; padding: 48px 0; border-top: 1px solid var(--line); scroll-margin-top: 12px; }
+.num { display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--ember); color: var(--ember); font-weight: 800; }
+h2 { font-size: 26px; line-height: 1.25; margin: 14px 0; }
+ul { padding-left: 20px; color: var(--dim); display: grid; gap: 8px; }
+strong, b { color: var(--text); }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 16px 40px rgb(0 0 0 / .4); }
+section.solo { grid-template-columns: minmax(0, 620px); justify-content: center; }
+footer { text-align: center; color: var(--dim); font-size: 13px; padding: 40px 20px; border-top: 1px solid var(--line); }
+a:focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
+@media (max-width: 860px) { section { grid-template-columns: minmax(0, 1fr); gap: 20px; padding: 36px 0; } }

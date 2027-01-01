@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <!-- Exact 1:1 Squircle Background Gradient from Campfire App Icon -->
+    <linearGradient id="bgGrad" x1="56" y1="48" x2="456" y2="464" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7A2DF7"/>
+      <stop offset="48%" stop-color="#5B33E3"/>
+      <stop offset="100%" stop-color="#3335AC"/>
+    </linearGradient>
+
+    <!-- Exact 1:1 Inner Glowing Lavender Ember -->
+    <radialGradient id="emberGlow" cx="256" cy="344" r="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EBD4FA"/>
+      <stop offset="30%" stop-color="#E4C8FB"/>
+      <stop offset="56%" stop-color="#C9AEFB"/>
+      <stop offset="82%" stop-color="#A685FA"/>
+      <stop offset="100%" stop-color="#906AF8"/>
+    </radialGradient>
+
+    <!-- Exact 1:1 Inner Flame Path -->
+    <path
+      id="innerFlamePath"
+      d="M255.1 237.0 L285.8 295.7 L294.8 275.9 C310.0 296.0 318.2 316.0 318.2 336.0 C318.2 372.5 290.4 397.7 256.0 397.7 C221.6 397.7 193.2 372.5 193.2 336.0 C193.2 318.5 199.5 301.5 209.1 290.3 L218.1 311.1 Z"
+    />
+
+    <!-- Mask cutting the inner flame cleanly out of the white flame -->
+    <mask id="flameCutout">
+      <rect width="512" height="512" fill="#FFFFFF"/>
+      <use href="#innerFlamePath" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <!-- Continuous Superellipse Squircle (Transparent Outside) -->
+  <path
+    d="M256 24 C372 24 416 24 446 42 C466 54 476 68 482 96 C488 126 488 168 488 256 C488 344 488 386 482 416 C476 444 466 458 446 470 C416 488 372 488 256 488 C140 488 96 488 66 470 C46 458 36 444 30 416 C24 386 24 344 24 256 C24 168 24 126 30 96 C36 68 46 54 66 42 C96 24 140 24 256 24 Z"
+    fill="url(#bgGrad)"
+  />
+
+  <!-- Exact 1:1 Inner Glowing Ember -->
+  <use href="#innerFlamePath" fill="url(#emberGlow)"/>
+
+  <!-- Exact 1:1 Outer Crisp White Flame -->
+  <path
+    d="M255.1 112.5 L308.4 216.3 L326.4 179.3 C352.0 218.0 367.0 256.0 367.0 293.0 C367.0 354.5 318.0 398.6 255.5 398.6 C193.0 398.6 144.1 354.5 144.1 293.0 C144.1 260.0 156.5 228.0 172.9 204.5 L191.0 240.7 Z"
+    fill="#FFFFFF"
+    mask="url(#flameCutout)"
+  />
+</svg>

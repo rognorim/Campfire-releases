@@ -1,5 +1,5 @@
 // Кнопка «Скачать» ведёт прямо на x64-установщик последнего выпуска.
-// Если GitHub не ответил, остаётся ссылка на страницу выпуска.
+// Если GitHub не ответил, остаётся прямая ссылка из index.html.
 fetch("https://api.github.com/repos/rognorim/Campfire-releases/releases/latest")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
   .then(release => {
